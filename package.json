@@ -1,0 +1,41 @@
+{
+  "name": "epochlens",
+  "version": "0.1.0",
+  "description": "A smart bidirectional timestamp inspector: paste any unix timestamp (s/ms/us/ns auto-detected) or date, see every representation. Zero dependencies.",
+  "bin": {
+    "epochlens": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "timestamp",
+    "epoch",
+    "unix-time",
+    "datetime",
+    "iso8601",
+    "converter",
+    "cli",
+    "date",
+    "devtools"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/epochlens.git"
+  },
+  "homepage": "https://github.com/jjdoor/epochlens#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/epochlens/issues"
+  }
+}

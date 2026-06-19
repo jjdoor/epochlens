@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Menlo, 'SF Mono', 'DejaVu Sans Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="420" fill="url(#bg)"/>
+  <rect width="1000" height="420" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- faint grid -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="0" y1="105" x2="1000" y2="105"/>
+    <line x1="500" y1="0" x2="500" y2="420"/>
+    <line x1="750" y1="0" x2="750" y2="420"/>
+  </g>
+
+  <!-- faint background note -->
+  <text x="60" y="400" fill="#1d2530" font-size="14">one number in → every representation out · no date -r vs date -d @</text>
+
+  <!-- terminal dots -->
+  <g>
+    <circle cx="936" cy="34" r="6" fill="#f85149"/>
+    <circle cx="958" cy="34" r="6" fill="#d29922"/>
+    <circle cx="980" cy="34" r="6" fill="#3fb950"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="60" y="118" font-size="64" font-weight="700" letter-spacing="-1">
+    <tspan fill="#79c0ff">epoch</tspan><tspan fill="#56d364">lens</tspan>
+  </text>
+  <text x="62" y="156" font-size="21" fill="#8b949e">inspect any timestamp — every representation at once</text>
+
+  <!-- output panel -->
+  <rect x="48" y="190" width="904" height="158" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- header -->
+  <text x="68" y="220" font-size="15" fill="#6e7681">$ <tspan fill="#8b949e">epochlens</tspan> <tspan fill="#56d364">1718750000</tspan>  <tspan fill="#6e7681">(detected: unix seconds)</tspan></text>
+
+  <!-- rows -->
+  <g font-size="17">
+    <text x="68" y="250"><tspan fill="#6e7681">unix ms</tspan><tspan x="172" fill="#c9d1d9">1718750000000</tspan></text>
+    <text x="68" y="276"><tspan fill="#6e7681">unix ns</tspan><tspan x="172" fill="#c9d1d9">1718750000000000000</tspan></text>
+    <text x="68" y="302"><tspan fill="#6e7681">iso utc</tspan><tspan x="172" fill="#79c0ff">2024-06-18T22:33:20Z</tspan></text>
+    <text x="68" y="328"><tspan fill="#6e7681">relative</tspan><tspan x="172" fill="#d29922">2 minutes ago</tspan></text>
+  </g>
+
+  <!-- precision chip -->
+  <g>
+    <rect x="724" y="232" width="210" height="26" rx="6" fill="#10301c" stroke="#3fb950" stroke-width="1.2"/>
+    <text x="740" y="250" font-size="14" fill="#56d364" font-weight="700">s · ms · µs · ns</text>
+  </g>
+
+  <!-- install hint -->
+  <text x="60" y="374" font-size="17" fill="#58a6ff">$ npx epochlens <tspan fill="#6e7681">·</tspan> pip install epochlens</text>
+</svg>
